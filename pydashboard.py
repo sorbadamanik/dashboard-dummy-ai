@@ -11,7 +11,7 @@ st.title("Dashboard Analitik Bisnis Berbasis AI")
 st.caption("Dashboard interaktif untuk analisis performa penjualan dengan insight dari AI")
 
 # load data
-df_raw = pd.read_csv(r"E:\Downloads\kagglesuperset\samplesuperset.csv", encoding="latin1")
+df_raw = pd.read_csv("samplesuperset.csv", encoding="latin1")
 df_raw["Order Date"] = pd.to_datetime(df_raw["Order Date"])
 
 # filter sidebar
